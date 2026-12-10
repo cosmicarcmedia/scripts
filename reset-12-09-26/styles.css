@@ -30,7 +30,7 @@ a:hover{text-decoration-thickness:2px}
 .wrap{width:100%;max-width:70rem;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
 
 h1,h2,h3{color:var(--ink);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:0}
-h2{font-size:clamp(1.75rem,1.2rem + 2.4vw,2.6rem);margin-bottom:.6em;max-width:20ch}
+h2{font-size:clamp(1.75rem,1.2rem + 2.4vw,2.6rem);margin-bottom:.6em;max-width:20ch;text-wrap:balance}
 p{margin:0 0 1em;max-width:var(--measure)}
 p:last-child{margin-bottom:0}
 .lede{color:var(--ink)}
@@ -79,7 +79,8 @@ section{padding:clamp(48px,8vw,104px) 0}
 .short{padding-top:clamp(24px,4vw,48px);padding-bottom:clamp(24px,4vw,48px)}
 .mid{padding-top:clamp(32px,5vw,64px)}
 
-.big-lines{font-size:clamp(1.9rem,1rem + 4vw,3.4rem);line-height:1.15;letter-spacing:-.025em;color:var(--ink);font-weight:500;max-width:14em;margin:0 0 .7em}
+.big-lines{font-size:clamp(1.9rem,1rem + 4vw,3.4rem);line-height:1.15;letter-spacing:-.025em;color:var(--ink);font-weight:500;max-width:14em;margin:0 0 .7em;text-wrap:balance}
+.mid .big-lines{font-size:clamp(1.5rem,1rem + 2.2vw,2.3rem)}
 
 /* Coach quotes */
 .quotes{display:grid;gap:40px;margin-top:48px}
